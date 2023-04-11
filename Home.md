@@ -13,4 +13,4 @@
 
 
 
-En este documento se hará la documentación de el parcial #2 de Automatización y control de procesos.
+En este documento se hará la documentación del parcial #2 de Automatización y control de procesos.
