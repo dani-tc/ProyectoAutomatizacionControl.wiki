@@ -1,21 +1,20 @@
-Proyecto de Automatización y Control de Procesos
+***<p style="text-align: center;">Proyecto de Automatización y Control de Procesos</p>***
+
+
+***<p style="text-align: center;">Juan Felipe Rivera Neira</p>***
 
 
 
-Juan Felipe Rivera Neira
+***<p style="text-align: center;">Daniel Antonio Torres Castillo</p>***
 
 
 
-Daniel Antonio Torres Castillo
+***<p style="text-align: center;">Victor Ángel Araque Rangel</p>***
 
 
 
-Victor Ángel Araque Rangel
+***<p style="text-align: center;">Universidad de La Sabana</p>***
 
 
 
-Universidad de La Sabana
-
-
-
-2023
+***<p style="text-align: center;">2023</p>***
