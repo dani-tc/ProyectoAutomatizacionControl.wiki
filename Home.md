@@ -1,20 +1,16 @@
-***<p style="text-align: center;">Proyecto de Automatización y Control de Procesos</p>***
-
-
-***<p style="text-align: center;">Juan Felipe Rivera Neira</p>***
+# Proyecto de Automatizacion y Control de Procesos 
 
 
 
-***<p style="text-align: center;">Daniel Antonio Torres Castillo</p>***
+## Integrantes:
+
+* Juan Felipe Rivera Neira
+* Daniel Antonio Torres Castillo
+* Victor Angel Araque Rangel
+
+###  Universidad de la Sabana
 
 
 
-***<p style="text-align: center;">Victor Ángel Araque Rangel</p>***
 
-
-
-***<p style="text-align: center;">Universidad de La Sabana</p>***
-
-
-
-***<p style="text-align: center;">2023</p>***
+En este documento se hará la documentación de el parcial #2 de Automatización y control de procesos.
