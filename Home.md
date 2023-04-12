@@ -1,4 +1,4 @@
-# Proyecto de Automatizacion y Control de Procesos 
+# Proyecto de Automatización y Control de Procesos 
 
 
 
@@ -8,9 +8,9 @@
 * Daniel Antonio Torres Castillo
 * Victor Angel Araque Rangel
 
-###  Universidad de la Sabana
+###  Universidad de La Sabana
 
 
 
 
-En este documento se hará la documentación del parcial #2 de Automatización y control de procesos.
+En esta wiki se hará la documentación del parcial #2 de Automatización y control de procesos.
